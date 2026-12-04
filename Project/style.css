@@ -20,8 +20,12 @@ a{
   align-items: center;
   justify-content: center;
 }
+.image{
+  height:350px;
+  
+}
 nav a{
-   background-color: green;
+   background-color: rgb(202, 2, 2);
    color:white;
    flex: 1;
    text-align:center;
@@ -41,9 +45,12 @@ nav a:hover{
   font: bolder;
 }
 #footer{
-  background-color:green;
+  background-color:rgb(202, 2, 2);
   color:white;
 }
 #main{
    flex:2;
+}
+#space{
+  padding:10px;
 }
