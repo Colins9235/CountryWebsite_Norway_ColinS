@@ -44,6 +44,11 @@ nav a:hover{
   font-size:large;
   font: bolder;
 }
+.subbanner{
+  background-color: lightblue;
+  color:white;
+
+}
 #footer{
   background-color:rgb(202, 2, 2);
   color:white;
@@ -51,6 +56,6 @@ nav a:hover{
 #main{
    flex:2;
 }
-#space{
+.space{
   padding:10px;
 }
