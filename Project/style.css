@@ -22,7 +22,6 @@ a{
 }
 .image{
   height:350px;
-  
 }
 nav a{
    background-color: rgb(202, 2, 2);
@@ -58,4 +57,13 @@ nav a:hover{
 }
 .space{
   padding:10px;
+}
+#subleft{
+  flex:3;
+}
+#submid{
+  flex:3;
+}
+#subright{
+  flex:3;
 }
