@@ -23,6 +23,9 @@ a{
 .image{
   height:350px;
 }
+.wrap{
+  flex-wrap: wrap;
+}
 nav a{
    background-color: rgb(202, 2, 2);
    color:white;
@@ -59,11 +62,11 @@ nav a:hover{
   padding:10px;
 }
 #subleft{
-  flex:3;
+  flex:1;
 }
 #submid{
-  flex:3;
+  flex:1;
 }
 #subright{
-  flex:3;
+  flex:1;
 }
