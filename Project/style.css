@@ -23,8 +23,17 @@ a{
 .image{
   height:350px;
 }
+.imagecenter{
+  text-align: center;
+}
+.imagebackground{
+  background-color: rgba(243, 240, 240, 0.719);
+}
 .wrap{
   flex-wrap: wrap;
+}
+.mainpageinfo{
+  flex: 1;
 }
 nav a{
    background-color: rgb(202, 2, 2);
