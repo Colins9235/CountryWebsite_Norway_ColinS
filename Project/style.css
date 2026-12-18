@@ -58,8 +58,9 @@ div div{
   margin: 2px;
 }
 #banner{
-  background-color:white;
-  color:black;
+  background-color:darkblue;
+  margin: 3px;
+  color:white;
   padding:20px;
   font-size:large;
   font: bolder;
